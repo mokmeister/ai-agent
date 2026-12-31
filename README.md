@@ -21,12 +21,19 @@ The program we're building is a CLI tool that:
 For example, I have a buggy calculator app, so I used my agent to fix the code:
 
 > uv run main.py "fix my calculator app, it's not starting correctly"
+
 Calling function: get_files_info
+
 Calling function: get_file_content
+
 Calling function: write_file
+
 Calling function: run_python_file
+
 Calling function: write_file
+
 Calling function: run_python_file
+
 Final response:
 Great! The calculator app now seems to be working correctly. The output shows the expression and the result in a formatted way.
 
